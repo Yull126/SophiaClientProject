@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Twin Cities Animal Rescue | Contact</title>
+</head>
+<body>
+  <header>
+    <h1>Get in Touch</h1>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Service Area</h2>
+      <p>We serve Minneapolis, Saint Paul, and communities throughout the greater Twin Cities area. Some in-person appointments may require coordination within our volunteer network.</p>
+    </section>
+
+    <section>
+      <h2>Office Hours</h2>
+      <p>Monday through Friday: 9:00 a.m. to 5:00 p.m.<br>
+      Saturday: 10:00 a.m. to 2:00 p.m.<br>
+      Sunday: Closed</p>
+    </section>
+
+    <section>
+      <h2>Volunteer or Foster Interest Form</h2>
+      <form action="#" method="post">
+        <fieldset>
+          <legend>Your Information</legend>
+
+          <p>
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" required>
+          </p>
+
+          <p>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+          </p>
+
+          <p>
+            <label for="interest">Interest type:</label>
+            <select id="interest" name="interest" required>
+              <option value="">Please choose an option</option>
+              <option value="volunteer">Volunteer</option>
+              <option value="foster">Foster</option>
+              <option value="adoption">Adoption information</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="availability">Availability:</label>
+            <textarea id="availability" name="availability" rows="3" required></textarea>
+          </p>
+
+          <p>
+            <label for="experience">Experience with pets:</label>
+            <textarea id="experience" name="experience" rows="3" required></textarea>
+          </p>
+
+          <p>
+            <label for="message">Short message:</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+          </p>
+
+          <button type="submit">Submit Interest Form</button>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Twin Cities Animal Rescue</p>
+  </footer>
+</body>
+</html>
